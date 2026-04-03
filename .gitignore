@@ -1,0 +1,99 @@
+# Python bytecode
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# Django stuff
+*.log
+*.pot
+*.py[cod]
+*.sqlite3
+*.db
+.DS_Store
+*.env
+
+# Migrations
+**/migrations/*
+
+# Environment
+.env
+*.env
+venv/
+env/
+ENV/
+
+# macOS
+.DS_Store
+
+# Node modules
+node_modules/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# pytest
+.pytest_cache/
+.cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+.settings/
+.vscode/*
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Static files
+staticfiles/
+static/
+assets/
+
+# Media files
+media/
+
+# Local development
+local_settings.py
+
+# SQLite database
+*.sqlite3
+
+# Test output
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+
+# System files
+Thumbs.db
+desktop.ini
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Sentry
+.sentryclirc
+
+# Pycharm
+.idea/
+
+# Heroku
+/.heroku/
